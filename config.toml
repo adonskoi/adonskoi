@@ -1,5 +1,6 @@
 # The URL the site will be built for
 base_url = "https://adonskoi.com"
+title = "Aleksandr Donskoi"
 theme = "zola-sam"
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
@@ -17,7 +18,7 @@ highlight_code = false
 
 sam_menu = [
     { text = "contacts", link = "/contacts"},
-    { text = "posts", link = "/posts" },
+    { text = "projects", link = "/projects"},
     { text = "about", link = "/about"},
     { text = "cv", link = "/cv.pdf"},
 ]
