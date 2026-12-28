@@ -1,0 +1,15 @@
+# Aleksandr Donskoi
+
+> Personal site of Aleksandr Donskoi, a software engineer living in Belgrade, Serbia. Works on backend services in Python and Go, and with agentic systems and LLM integrations.
+
+## Pages
+
+- [About](https://adonskoi.com/about/): short introduction
+- [Projects](https://adonskoi.com/projects/): list of projects
+- [Contacts](https://adonskoi.com/contacts/): Telegram, LinkedIn, GitHub, Twitter and email
+- [CV](https://adonskoi.com/cv.pdf): work experience, skills and education (PDF)
+
+## Projects
+
+- [Lunar Lander](https://adonskoi.com/lunar-lander/): a browser version of the 1979 Atari arcade game, drawn with vector lines on a canvas
+- [Veer](https://veer.adonskoi.com): an offline-first weather app for hiking and outdoor decisions
