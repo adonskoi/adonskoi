@@ -13,3 +13,4 @@
 
 - [Lunar Lander](https://adonskoi.com/lunar-lander/): a browser version of the 1979 Atari arcade game, drawn with vector lines on a canvas
 - [Veer](https://veer.adonskoi.com): an offline-first weather app for hiking and outdoor decisions
+- [rorrim](https://http.adonskoi.com): an HTTP and WebSocket mirror that returns every request as JSON; query parameters such as _status, _delay and _stream change the response
